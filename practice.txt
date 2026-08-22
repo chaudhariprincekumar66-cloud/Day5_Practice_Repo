@@ -1,0 +1,3 @@
+1. Prince kumar chaudhari
+2. git commit -m "message"
+3. git commit save changes on local system and git push save changes on remote repo.
